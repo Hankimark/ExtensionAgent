@@ -1,0 +1,110 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "name": "Zero.inc: Connect Your Professional Network to your CRM.",
+  "version": "2.15.6",
+  "description": "Capture contacts, sync messages, and track LinkedIn outreach",
+  "action": {
+    "default_title": "Open Zero",
+    "default_icon": "assets/icon-32.png",
+    "default_popup": "dist/popup/index.html"
+  },
+  "options_ui": {
+    "page": "dist/options/index.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "dist/background/index.mjs"
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "cookies"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "externally_connectable": {
+    "matches": [
+      "https://app.zero.inc/*",
+      "https://*/*",
+      "http://localhost/*"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.linkedin.com/*",
+        "https://www.linkedin.com/*"
+      ],
+      "exclude_matches": [
+        "https://www.linkedin.com/sales/*"
+      ],
+      "js": [
+        "dist/contentScripts/get-extension-id.js"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": [
+        "https://*.linkedin.com/*",
+        "https://www.linkedin.com/*"
+      ],
+      "exclude_matches": [
+        "https://www.linkedin.com/sales/*"
+      ],
+      "js": [
+        "dist/contentScripts/privacy-protection.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true,
+      "match_about_blank": true
+    },
+    {
+      "matches": [
+        "https://*.linkedin.com/*",
+        "https://www.linkedin.com/*",
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://twitter.com/*",
+        "https://www.twitter.com/*"
+      ],
+      "exclude_matches": [
+        "https://www.linkedin.com/sales/*"
+      ],
+      "css": [
+        "dist/contentScripts/style.css"
+      ],
+      "js": [
+        "dist/contentScripts/index.global.js"
+      ],
+      "world": "ISOLATED"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "dist/contentScripts/style.css",
+        "dist/contentScripts/assets/*",
+        "assets/*",
+        "assets/fonts/*",
+        "assets/rive/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' http://localhost:* https: https://api.zero.inc; frame-src https://app.zero.inc"
+  }
+}

@@ -1,0 +1,1 @@
+import{d as s,o as a,c as n,a as o,i as p,b as r,s as i}from"./common-setup-DsegiKYk.js";const c={class:"px-4 py-10 text-center text-gray-700 dark:text-gray-200"},l=s({__name:"Options",setup(m){return(_,t)=>(a(),n("main",c,[...t[0]||(t[0]=[o("div",null,"Options",-1)])]))}});p(globalThis,"options");const e=r(l);i(e);e.mount("#app");

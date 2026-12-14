@@ -1,0 +1,26 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_190_10)">
+<mask id="mask0_190_10" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="0" width="15" height="15">
+<path d="M11.5078 14.0601L10.0078 11.462" stroke="white" stroke-width="1.3"/>
+<path d="M6.00781 4.53369L4.50781 1.93562" stroke="white" stroke-width="1.3"/>
+<path d="M14.0684 11.4956L11.4703 9.99561" stroke="white" stroke-width="1.3"/>
+<path d="M4.54199 5.99561L1.94392 4.49561" stroke="white" stroke-width="1.3"/>
+<path d="M15.0039 7.99512L12.0039 7.99512" stroke="white" stroke-width="1.3"/>
+<path d="M4.00391 7.99512L1.00391 7.99512" stroke="white" stroke-width="1.3"/>
+<path d="M14.0635 4.49512L11.4654 5.99512" stroke="white" stroke-width="1.3"/>
+<path d="M4.5376 9.99512L1.93952 11.4951" stroke="white" stroke-width="1.3"/>
+<path d="M11.4995 1.93457L9.99951 4.53265" stroke="white" stroke-width="1.3"/>
+<path d="M5.99951 11.4609L4.49951 14.059" stroke="white" stroke-width="1.3"/>
+<path d="M7.99902 0.999023L7.99902 3.99902" stroke="white" stroke-width="1.3"/>
+<path d="M7.99902 11.999L7.99902 14.999" stroke="white" stroke-width="1.3"/>
+</mask>
+<g mask="url(#mask0_190_10)">
+<g clip-path="url(#paint0_angular_190_10_clip_path)" data-figma-skip-parse="true"><g transform="matrix(-0.00259426 -0.00756768 0.00756768 -0.00259426 8.00847 7.99777)"><foreignObject x="-1125" y="-1125" width="2250" height="2250"><div xmlns="http://www.w3.org/1999/xhtml" style="background:conic-gradient(from 90deg,rgba(217, 217, 217, 1) 0deg,rgba(35, 35, 35, 1) 360deg);height:100%;width:100%;opacity:1"></div></foreignObject></g></g><rect x="18.1704" y="12.9712" width="16" height="16" transform="rotate(161.078 18.1704 12.9712)" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_ANGULAR&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.85098040103912354,&#34;g&#34;:0.85098040103912354,&#34;b&#34;:0.85098040103912354,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:0.13807091116905212,&#34;g&#34;:0.13807091116905212,&#34;b&#34;:0.13807091116905212,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;stopsVar&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.85098040103912354,&#34;g&#34;:0.85098040103912354,&#34;b&#34;:0.85098040103912354,&#34;a&#34;:1.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:0.13807091116905212,&#34;g&#34;:0.13807091116905212,&#34;b&#34;:0.13807091116905212,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;transform&#34;:{&#34;m00&#34;:-5.1885166168212891,&#34;m01&#34;:15.135365486145020,&#34;m02&#34;:3.0350446701049805,&#34;m10&#34;:-15.135365486145020,&#34;m11&#34;:-5.1885166168212891,&#34;m12&#34;:18.159708023071289},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;visible&#34;:true}"/>
+</g>
+</g>
+<defs>
+<clipPath id="paint0_angular_190_10_clip_path"><rect x="18.1704" y="12.9712" width="16" height="16" transform="rotate(161.078 18.1704 12.9712)"/></clipPath><clipPath id="clip0_190_10">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

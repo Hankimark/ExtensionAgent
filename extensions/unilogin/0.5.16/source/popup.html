@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniLogin</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icons/icon-48.png" width="32" height="32" alt="" />
+        <div><strong>UniLogin</strong><small data-i18n="sessionSync">Profile synchronization</small></div>
+        <button id="toggle-request" class="header-action" type="button" aria-expanded="false" aria-controls="request-panel" data-i18n="linkProfile">Link a profile</button>
+      </header>
+      <div id="request-panel" class="request-panel" hidden>
+        <label for="request-code" data-i18n="connectRequest">Enter your profile code</label>
+        <div class="request-code-row">
+          <input id="request-code" inputmode="text" maxlength="14" autocomplete="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX" aria-describedby="request-code-help" />
+          <button id="open-request" data-i18n="continue">Continue</button>
+        </div>
+        <p class="privacy" id="request-code-help" data-i18n="connectRequestHelp">Enter the code shown by the application asking you to link your profile.</p>
+      </div>
+      <section id="accounts" hidden>
+        <label data-i18n="syncedAccounts">Synchronized accounts</label>
+        <div id="account-list" class="authorization-list"></div>
+      </section>
+      <section id="permission" hidden>
+        <div class="state pending"><span></span><div><strong id="permission-title" data-i18n="allowSync">Allow synchronization</strong><small data-i18n="compatibleWebAccess">Access to compatible web services</small></div></div>
+        <p class="privacy" data-i18n="permissionPrivacy">Your browser requests web access. UniLogin only uses it for paired accounts and does not collect message content.</p>
+        <button id="grant" class="wide" data-i18n="allowAndFinish">Allow and finish</button>
+        <button id="cancel" class="link" data-i18n="cancel">Cancel</button>
+      </section>
+      <p id="message" role="status"></p>
+    </main>
+    <dialog id="revoke-dialog" aria-labelledby="revoke-dialog-title" aria-describedby="revoke-dialog-description">
+      <form method="dialog">
+        <div class="dialog-copy">
+          <strong id="revoke-dialog-title" data-i18n="stopSyncTitle">Stop synchronization?</strong>
+          <p id="revoke-dialog-description"></p>
+        </div>
+        <div class="dialog-actions">
+          <button class="secondary" value="cancel" data-i18n="cancel">Cancel</button>
+          <button class="danger" value="confirm" data-i18n="stopSynchronization">Stop synchronization</button>
+        </div>
+      </form>
+    </dialog>
+    <script src="popup.js"></script>
+  </body>
+</html>
